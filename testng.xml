@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="org.facebooklogin.FacebookLoginTest"/>
+      <class name="demoTestNG.TestScenario11"/>
+      <class name="oopsPolymorphism.QA2"/>
+      <class name="demoTestNG.TestScenario12"/>
+      <class name="demoTestNG.TestScenario"/>
+      <class name="demoTestNG.TestScenario_Assertions"/>
+      <class name="demoTestNG.TestScenario10"/>
+      <class name="org.facebooklogin.FacebookSignUpTest"/>
+      <class name="org.wipro.automation.sd.base.InitiateBrowser"/>
+      <class name="org.xyz.automation.saucedemo.WebElementListExample"/>
+      <class name="demoTestNG.TestScenario9"/>
+      <class name="demoTestNG.TestScenario8"/>
+      <class name="demoTestNG.TestScenarioDependencies"/>
+      <class name="demoTestNG.TestScenario3"/>
+      <class name="demoTestNG.TestScenario2"/>
+      <class name="org.xyz.automation.saucedemo.FirstAutomation"/>
+      <class name="demoTestNG.TestScenario7"/>
+      <class name="demoTestNG.TestScenario6"/>
+      <class name="demoTestNG.TestScenario5"/>
+      <class name="oopsPolymorphism.QA1"/>
+      <class name="demoTestNG.TestScenario4"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

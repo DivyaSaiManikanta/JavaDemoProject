@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="6"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.007">
+  <properties />
+  
+  
+            <testcase name="second_testcase" time="0.001" classname="demoTestNG.TestScenario2" />
+                <testcase name="first_testcase" time="0.001" classname="demoTestNG.TestScenario2" />
+                <testcase name="sixth_testcase" time="0.001" classname="demoTestNG.TestScenario2" />
+                <testcase name="third_testcase" time="0.001" classname="demoTestNG.TestScenario2" />
+                <testcase name="firth_testcase" time="0.002" classname="demoTestNG.TestScenario2" />
+                <testcase name="fourth_testcase" time="0.001" classname="demoTestNG.TestScenario2" />
+      
+</testsuite>
